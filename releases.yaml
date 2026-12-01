@@ -200,6 +200,17 @@ releases:
             <<: *packages-wb-2609-armhf-wb7-trixie
             wb-mqtt-homeui: 2.248.1-wb104-a70ab64c-wb101
 
+    wb-2609-cb8ea449:
+        wb7/trixie:
+            <<: *packages-wb-2609-armhf-wb7-trixie
+
+            mplc4-oni-plc-w: 1.3.10.39213
+            wb-hwconf-manager: 1.72.2-cb8ea449
+            wb-mqtt-homeui: 2.248.1-wb104-cb8ea449
+            wb-homeui-backend: 2.248.1-wb104-cb8ea449
+            wb-utils: 4.30.0-cb8ea449
+            wb-mqtt-serial: 2.268.0-wb108-cb8ea449
+
     wb-2606:
         packages-common: &packages-wb-2606
             atecc-util: 0.4.13-wb101
@@ -3043,6 +3054,7 @@ suites:
         wb-2507-cb8ea449: _firmwares_stable
         wb-2606-cb8ea449: _firmwares_stable
         wb-2609-a70ab64c: _firmwares_stable
+        wb-2609-cb8ea449: _firmwares_stable
 
     bootloaders:
         stable: _bootloaders_stable
