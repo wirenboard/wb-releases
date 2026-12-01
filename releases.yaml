@@ -195,6 +195,11 @@ releases:
             wb-sway: 1.10.1-2+wb101
             wb-sway-kiosk: 1.10.1-2+wb101
 
+    wb-2609-a70ab64c:
+        wb7/trixie:
+            <<: *packages-wb-2609-armhf-wb7-trixie
+            wb-mqtt-homeui: 2.248.1-wb104-a70ab64c-wb101
+
     wb-2606:
         packages-common: &packages-wb-2606
             atecc-util: 0.4.13-wb101
@@ -3037,6 +3042,7 @@ suites:
         wb-2501-cb8ea449: _firmwares_stable
         wb-2507-cb8ea449: _firmwares_stable
         wb-2606-cb8ea449: _firmwares_stable
+        wb-2609-a70ab64c: _firmwares_stable
 
     bootloaders:
         stable: _bootloaders_stable
