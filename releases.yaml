@@ -198,6 +198,7 @@ releases:
     wb-2609-a70ab64c:
         wb7/trixie:
             <<: *packages-wb-2609-armhf-wb7-trixie
+            wb-homeui-backend: 2.248.1-wb104-a70ab64c-wb101
             wb-mqtt-homeui: 2.248.1-wb104-a70ab64c-wb101
 
     wb-2606:
