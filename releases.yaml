@@ -1,7 +1,7 @@
 releases:
     wb-2612:
         packages-common: &packages-wb-2612
-            atecc-util: 0.6.0
+            atecc-util: 0.6.1
             ca-certificates-contactless: '0.1'
             cmux: '1.2'
             comerr-dev: 2.1-1.47.2-3+wb100
@@ -20,7 +20,7 @@ releases:
             frps: 0.71.0-5-g34752b7c-wb5
             fuse2fs: 1.47.2-3+wb100
             gir1.2-modemmanager-1.0: 1.24.0-1+deb13u1-wb102
-            gir1.2-nm-1.0: 1.52.1-1-wb100
+            gir1.2-nm-1.0: 1.52.1-1-wb101
             hubpower: '1.0'
             intrahouse: 5.17.67
             intrascada: 5.17.67
@@ -41,8 +41,8 @@ releases:
             libmosquitto1: 2.0.21-1-wb100
             libmosquittopp-dev: 2.0.21-1-wb100
             libmosquittopp1: 2.0.21-1-wb100
-            libnm-dev: 1.52.1-1-wb100
-            libnm0: 1.52.1-1-wb100
+            libnm-dev: 1.52.1-1-wb101
+            libnm0: 1.52.1-1-wb101
             libsigrok-dev: 0.5.2-5.1+wb106
             libsigrok4t64: 0.5.2-5.1+wb106
             libsigrokcxx-dev: 0.5.2-5.1+wb106
@@ -54,70 +54,70 @@ releases:
             logsave: 1.47.2-3+wb100
             mmc-utils: 0+git20180327.b4fe0c8c-1+wb1
             modbus-utils: 1.4.1
-            modbus-utils-rpc: 1.3.5
+            modbus-utils-rpc: 1.3.6
             modemmanager: 1.24.0-1+deb13u1-wb102
             modemmanager-dev: 1.24.0-1+deb13u1-wb102
             modemmanager-doc: 1.24.0-1+deb13u1-wb102
             mosquitto: 2.0.21-1-wb100
             mosquitto-clients: 2.0.21-1-wb100
             mosquitto-dev: 2.0.21-1-wb100
-            mplc4-oni-plc-w: 1.3.10.36374
-            mqtt-tools: 1.4.7
+            mplc4-oni-plc-w: 1.3.10.39213
+            mqtt-tools: 1.4.8
             mqttui: 0.24.0-1
-            network-manager: 1.52.1-1-wb100
-            network-manager-config-connectivity-debian: 1.52.1-1-wb100
-            network-manager-dev: 1.52.1-1-wb100
-            network-manager-l10n: 1.52.1-1-wb100
+            network-manager: 1.52.1-1-wb101
+            network-manager-config-connectivity-debian: 1.52.1-1-wb101
+            network-manager-dev: 1.52.1-1-wb101
+            network-manager-l10n: 1.52.1-1-wb101
             nodejs: 24.20.0-wb100
             nodejs-16: 16.20.2-deb-1nodesource1
             python3-aioblescan: 0.2.14
             python3-dali: 0.11-wb100
-            python3-mqttrpc: 1.3.12
+            python3-mqttrpc: 1.3.14
             python3-sigrok: 0.5.2-5.1+wb106
             python3-umodbus: 1.0.4-2+wb1
-            python3-wb-common: 2.4.2
-            python3-wb-mcu-fw-updater: 1.19.1
+            python3-wb-common: 2.4.3
+            python3-wb-mcu-fw-updater: 1.19.2
             python3-zpl: 0.1.10-wb101
             rapidscada: 6.4.4-1
-            serial-tool: 1.2.5
+            serial-tool: 1.2.6
             ss-dev: 2.0-1.47.2-3+wb100
-            tailscale: 1.104.7
-            task-wb-base-system: 1.21.2
-            task-wb-common-pkgs: 1.21.2
+            tailscale: 1.106.3
+            task-wb-base-system: 1.21.3
+            task-wb-common-pkgs: 1.21.3
             wb-akko: 1.8.3-62
-            wb-ble-tesliot: 1.1.5
+            wb-ble-tesliot: 1.1.6
             wb-cc2652p-flasher: 1.2.1
-            wb-cli: 1.8.25
-            wb-cloud-agent: 1.9.4
-            wb-configs: 3.55.0
+            wb-cli: 1.8.27
+            wb-cloud-agent: 1.9.5
+            wb-configs: 3.56.0
             wb-daemon-watchdogs: '1.1'
             wb-dauerhaft-pro: 1.1.0
             wb-demo-kit-configs: 1.12.2
             wb-device-manager: 1.27.1
-            wb-diag-collect: 1.12.3
+            wb-diag-collect: 1.13.0
             wb-dt-overlays: 1.7.1
             wb-ec-firmware: 2.3.6
-            wb-essential: 1.21.2
+            wb-essential: 1.21.3
             wb-firmware-realtek: 1.0.5
-            wb-homeui-backend: 2.293.0
+            wb-homeui-backend: 2.295.8
             wb-hwconf-manager: 1.72.8
             wb-knxd-config: 1.1.9
-            wb-mb-explorer: 1.2.9
+            wb-mb-explorer: 1.2.10
             wb-mcu-fw-flasher: 1.7.5
-            wb-mcu-fw-updater: 1.19.1
+            wb-mcu-fw-updater: 1.19.2
             wb-modbus-ext-scanner: 1.5.4
-            wb-mqtt-adc: 2.9.3
-            wb-mqtt-alice: 0.14.2
+            wb-mqtt-adc: 2.9.5
+            wb-mqtt-alice: 0.14.5
             wb-mqtt-apcsnmp: '0.2'
             wb-mqtt-bmp085: '1.2'
             wb-mqtt-co2mon: 1.2.0
             wb-mqtt-confed: 1.19.1
-            wb-mqtt-dac: 1.2.7
-            wb-mqtt-dali: 1.43.4
+            wb-mqtt-dac: 1.2.8
+            wb-mqtt-dali: 1.44.0
             wb-mqtt-db: 2.11.3
-            wb-mqtt-db-cli: 1.5.1
+            wb-mqtt-db-cli: 1.5.3
             wb-mqtt-gpio: 2.20.1
-            wb-mqtt-homeui: 2.293.0
+            wb-mqtt-homeui: 2.295.8
             wb-mqtt-iec104: 1.4.5
             wb-mqtt-knx: 1.15.0
             wb-mqtt-logs: 1.7.1
@@ -125,7 +125,7 @@ releases:
             wb-mqtt-metrics: 0.8.2
             wb-mqtt-opcua: 1.6.4
             wb-mqtt-rfblinds: 1.1.0
-            wb-mqtt-serial: 2.300.0
+            wb-mqtt-serial: 2.301.0
             wb-mqtt-smartbus: '1.2'
             wb-mqtt-smartweb: 1.6.3
             wb-mqtt-snmp: 1.11.1
@@ -134,16 +134,16 @@ releases:
             wb-mqtt-w1: 2.4.4
             wb-mqtt-waterius: 1.1.1
             wb-mqtt-zigbee: 1.5.3
-            wb-nm-helper: 1.40.6
+            wb-nm-helper: 1.41.0
             wb-node-red: 1.2.1
-            wb-rules: 2.49.2
-            wb-rules-system: 1.13.10
+            wb-rules: 2.49.3
+            wb-rules-system: 1.13.11
             wb-scenarios: 1.10.9
-            wb-suite: 1.21.2
+            wb-suite: 1.21.3
             wb-tsgo: 7.1.0~dev.20260813
             wb-update-manager: 1.5.5
-            wb-update-notifier: 0.1.1
-            wb-utils: 4.30.2
+            wb-update-notifier: 0.1.2
+            wb-utils: 4.33.0
             wb-vout-watchdog: 1.2.2
             wb-welrok: 0.3.0
             wb-zigbee2mqtt: 1.4.4
@@ -176,7 +176,7 @@ releases:
             u-boot-tools-wb: 2:2025.04+wb1.1.9
             u-boot-wb7: 2:2025.04+wb1.1.9
             tm-cpps: '16304'
-            mplc4-wirenboard7: 1.3.10.38107
+            mplc4-wirenboard7: 1.3.10.39213
 
         wb8/trixie: &packages-wb-2612-armhf-wb8-trixie
             <<: *packages-wb-2612
@@ -190,9 +190,9 @@ releases:
             u-boot-tools-wb: 2:2025.04+wb1.1.9
             u-boot-wb8: 2:2025.04+wb1.1.9
             tm-cpps: '16402'
-            task-wirenboard-wb8: 1.21.2
-            wb-hdmi: 1.21.2
-            wb-hdmi-wayland: 1.21.2
+            task-wirenboard-wb8: 1.21.3
+            wb-hdmi: 1.21.3
+            wb-hdmi-wayland: 1.21.3
             wb-sway: 1.10.1-2+wb101
             wb-sway-kiosk: 1.10.1-2+wb101
 
