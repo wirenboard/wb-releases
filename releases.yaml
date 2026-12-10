@@ -2426,18 +2426,18 @@ releases:
             ledG: 3.10.0
             ledGe: 3.10.0
             # WB-MCM
-            mcm8: 1.11.2
-            mcm8G: 1.11.2
-            mcm8Ge: 1.11.2
-            mcm8Gec: 1.11.2
-            mcm8Gehv: 1.11.2
+            mcm8: 1.12.0
+            mcm8G: 1.12.0
+            mcm8Ge: 1.12.0
+            mcm8Gec: 1.12.0
+            mcm8Gehv: 1.12.0
             # WB-MAO
-            mao4G: 2.11.0
-            mao4G-C: 2.11.0
-            mao4Ge: 2.11.0
-            mao4Ge-C: 2.11.0
-            mao4Gemz: 2.11.0
-            mao4Gesic: 2.11.0
+            mao4G: 2.12.0
+            mao4G-C: 2.12.0
+            mao4Ge: 2.12.0
+            mao4Ge-C: 2.12.0
+            mao4Gemz: 2.12.0
+            mao4Gesic: 2.12.0
             # WB-MAI
             wb-mai6: 2.6.0
             wb-mai6-15: 2.6.0
