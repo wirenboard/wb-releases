@@ -2455,7 +2455,7 @@ releases:
             ups-v3: 1.4.3
             ups-v3-dlg2: 1.4.3
             # WB-MGE
-            mge_v3: 1.3.3
+            mge_v3: 1.4.0
             # WB-DALI
             dali3G: 1.3.0
             dali3G15: 1.3.0
