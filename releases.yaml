@@ -2243,6 +2243,7 @@ releases:
             # WB-DALI
             dali3G: 1.2.3
             dali3G15: 1.2.3
+            dali3A15: 1.3.1
             # WB-WALLSWITCH-ESL
             wallswGe: 1.0.3
             # Component firmwares
@@ -2457,8 +2458,9 @@ releases:
             # WB-MGE
             mge_v3: 1.4.0
             # WB-DALI
-            dali3G: 1.3.0
-            dali3G15: 1.3.0
+            dali3G: 1.3.1
+            dali3G15: 1.3.1
+            dali3A15: 1.3.1
             # WB-WALLSWITCH-ESL
             wallswGe: 1.0.3
             # Component firmwares
@@ -2683,6 +2685,7 @@ releases:
             # WB-DALI
             dali3G: 1.5.7
             dali3G15: 1.5.7
+            dali3A15: 1.6.2
             # WB-WALLSWITCH-ESL
             wallswGe: 1.5.7
             # ONOKOM
@@ -2909,6 +2912,7 @@ releases:
             # WB-DALI
             dali3G: 1.5.7
             dali3G15: 1.5.7
+            dali3A15: 1.6.2
             # WB-WALLSWITCH-ESL
             wallswGe: 1.5.7
             # ONOKOM
