@@ -113,7 +113,7 @@ releases:
             wb-mqtt-co2mon: 1.2.0
             wb-mqtt-confed: 1.19.1
             wb-mqtt-dac: 1.2.8
-            wb-mqtt-dali: 1.44.0
+            wb-mqtt-dali: 1.44.1
             wb-mqtt-db: 2.11.3
             wb-mqtt-db-cli: 1.5.3
             wb-mqtt-gpio: 2.20.2
