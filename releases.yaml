@@ -2286,6 +2286,7 @@ releases:
             ok_pn1b: 26.10.01
             ok_lg8e: 26.10.01
             ok_sm9e: 26.10.01
+            ok_fj1b: 26.12.01
             ok_air3c: 26.07.01
 
             # Deprecated
@@ -2503,6 +2504,7 @@ releases:
             ok_pn1b: 26.10.01
             ok_lg8e: 26.10.01
             ok_sm9e: 26.10.01
+            ok_fj1b: 26.12.01
             ok_air3c: 26.07.01
 
             # Deprecated
@@ -2732,6 +2734,7 @@ releases:
             ok_hs6e: 1.5.7
             ok_lg8e: 1.5.8
             ok_pn1b: 1.5.8
+            ok_fj1b: 1.6.2
 
             # Deprecated
             mr2m: 1.4.9
@@ -2959,6 +2962,7 @@ releases:
             ok_hs6e: 1.5.7
             ok_lg8e: 1.5.8
             ok_pn1b: 1.5.8
+            ok_fj1b: 1.6.2
 
             # Deprecated
             mr2m: 1.4.9
