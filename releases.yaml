@@ -323,7 +323,7 @@ releases:
             wb-cc2652p-flasher: 1.1.0
             wb-cli: 1.8.5
             wb-cloud-agent: 1.8.1-wb100
-            wb-configs: 3.50.2-wb101
+            wb-configs: 3.50.2-wb102
             wb-daemon-watchdogs: '1.1'
             wb-demo-kit-configs: 1.11.0
             wb-device-manager: 1.25.4
@@ -374,7 +374,7 @@ releases:
             wb-suite: 1.20.9
             wb-update-manager: 1.4.0
             wb-update-notifier: 0.1.1
-            wb-utils: 4.27.8-wb103
+            wb-utils: 4.27.8-wb104
             wb-welrok: 0.0.20
             wb-zigbee2mqtt: 1.4.2
             webif: '1.5'
