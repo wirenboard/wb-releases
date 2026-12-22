@@ -2403,26 +2403,26 @@ releases:
             mdm3G26: 2.13.0
             mdm3G26e: 2.13.0
             # WB-MAP
-            map3e_36: 2.15.1
-            map3e_031f6: 2.15.1
-            map3eG: 2.15.1
-            map3h51: 2.15.1
-            map6s: 2.15.1
-            map6s51: 2.15.1
-            map6se: 2.15.1
-            map12eG: 2.15.1
-            map12h: 2.15.1
-            map3eG16: 2.15.1
-            map3evG16: 2.15.1
-            map6seG16: 2.15.1
-            map6sG16: 2.15.1
-            map6semG16: 2.15.1
-            map3eG16e: 2.15.1
-            map3evG16e: 2.15.1
-            map6semG16e: 2.15.1
-            map12eGe: 2.15.1
-            map3etG16e: 2.15.1
-            map3eG16e2: 2.15.1
+            map3e_36: 2.16.0
+            map3e_031f6: 2.16.0
+            map3eG: 2.16.0
+            map3h51: 2.16.0
+            map6s: 2.16.0
+            map6s51: 2.16.0
+            map6se: 2.16.0
+            map12eG: 2.16.0
+            map12h: 2.16.0
+            map3eG16: 2.16.0
+            map3evG16: 2.16.0
+            map6seG16: 2.16.0
+            map6sG16: 2.16.0
+            map6semG16: 2.16.0
+            map3eG16e: 2.16.0
+            map3evG16e: 2.16.0
+            map6semG16e: 2.16.0
+            map12eGe: 2.16.0
+            map3etG16e: 2.16.0
+            map3eG16e2: 2.16.0
             # WB-MRGB
             mrgbwG: 3.10.0
             ledG: 3.10.0
