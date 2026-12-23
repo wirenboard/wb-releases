@@ -2205,6 +2205,8 @@ releases:
             map12eGe: 2.15.1
             map3etG16e: 2.15.1
             map3eG16e2: 2.15.1
+            map3eRA16: 3.0.1
+            map12eRA16: 3.0.1
             # WB-MRGB
             mrgbwG: 3.10.0
             ledG: 3.10.0
@@ -2423,6 +2425,8 @@ releases:
             map12eGe: 2.16.0
             map3etG16e: 2.16.0
             map3eG16e2: 2.16.0
+            map3eRA16: 3.0.1
+            map12eRA16: 3.0.1
             # WB-MRGB
             mrgbwG: 3.10.0
             ledG: 3.10.0
@@ -2649,6 +2653,11 @@ releases:
             map3evRG16e: 1.5.8
             map6sRG16e: 1.5.8
             map12eRG16e: 1.5.8
+            map3eRA16: 1.6.2
+            map3etRA16: 1.6.2
+            map3evRA16: 1.6.2
+            map6sRA16: 1.6.2
+            map12eRA16: 1.6.2
             # WB-MRGB
             mrgbwG: 1.4.9
             ledG: 1.4.9
@@ -2877,6 +2886,11 @@ releases:
             map3evRG16e: 1.5.8
             map6sRG16e: 1.5.8
             map12eRG16e: 1.5.8
+            map3eRA16: 1.6.2
+            map3etRA16: 1.6.2
+            map3evRA16: 1.6.2
+            map6sRA16: 1.6.2
+            map12eRA16: 1.6.2
             # WB-MRGB
             mrgbwG: 1.4.9
             ledG: 1.4.9
