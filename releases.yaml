@@ -2655,6 +2655,11 @@ releases:
             map3evRG16e: 1.5.8
             map6sRG16e: 1.5.8
             map12eRG16e: 1.5.8
+            map3eRA16: 1.6.2
+            map3etRA16: 1.6.2
+            map3evRA16: 1.6.2
+            map6sRA16: 1.6.2
+            map12eRA16: 1.6.2
             # WB-MRGB
             mrgbwG: 1.4.9
             ledG: 1.4.9
@@ -2883,6 +2888,11 @@ releases:
             map3evRG16e: 1.5.8
             map6sRG16e: 1.5.8
             map12eRG16e: 1.5.8
+            map3eRA16: 1.6.2
+            map3etRA16: 1.6.2
+            map3evRA16: 1.6.2
+            map6sRA16: 1.6.2
+            map12eRA16: 1.6.2
             # WB-MRGB
             mrgbwG: 1.4.9
             ledG: 1.4.9
