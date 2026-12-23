@@ -2205,6 +2205,9 @@ releases:
             map12eGe: 2.15.1
             map3etG16e: 2.15.1
             map3eG16e2: 2.15.1
+            map3eRG16e: 3.1.0
+            map3eRA16: 3.1.0
+            map12eRA16: 3.1.0
             # WB-MRGB
             mrgbwG: 3.10.0
             ledG: 3.10.0
@@ -2423,6 +2426,9 @@ releases:
             map12eGe: 2.16.0
             map3etG16e: 2.16.0
             map3eG16e2: 2.16.0
+            map3eRG16e: 3.1.0
+            map3eRA16: 3.1.0
+            map12eRA16: 3.1.0
             # WB-MRGB
             mrgbwG: 3.10.0
             ledG: 3.10.0
